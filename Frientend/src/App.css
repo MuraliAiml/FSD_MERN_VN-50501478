@@ -1,0 +1,75 @@
+#root {
+  max-width: 1400px;
+  margin: 20px auto;
+  padding: 3rem;
+  text-align: center;
+  background: linear-gradient(145deg, #0f172a, #020617);
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+/* Logo Section */
+.logo {
+  height: 7em;
+  padding: 2em;
+  will-change: filter, transform;
+  transition: all 400ms ease;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.logo:hover {
+  filter: drop-shadow(0 0 2.5em rgba(100, 108, 255, 0.9));
+  transform: scale(1.08) rotate(2deg);
+}
+
+.logo.react:hover {
+  filter: drop-shadow(0 0 2.5em rgba(97, 218, 251, 0.9));
+}
+
+/* Animation */
+@keyframes logo-spin {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+  50% {
+    transform: rotate(180deg) scale(1.05);
+  }
+  100% {
+    transform: rotate(360deg) scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 15s linear;
+  }
+}
+
+/* Card */
+.card {
+  padding: 2.5em;
+  margin: 1.5em auto;
+  max-width: 500px;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 22px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.5);
+  transition: all 350ms ease;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.01);
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.7);
+}
+
+/* Documentation Text */
+.read-the-docs {
+  color: #94a3b8;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-top: 1em;
+  letter-spacing: 0.4px;
+}
